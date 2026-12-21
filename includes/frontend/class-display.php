@@ -8,6 +8,7 @@
 namespace WebberZone\Popular_Authors\Frontend;
 
 use WebberZone\Popular_Authors\Frontend\Styles_Handler;
+use WebberZone\Popular_Authors\Util\Helpers;
 
 if ( ! defined( 'WPINC' ) ) {
 	die;
@@ -53,6 +54,9 @@ class Display {
 		$defaults = array_merge( $defaults, self::list_popular_authors_args() );
 
 		$args = wp_parse_args( $args, $defaults );
+
+		// Sanitize the attributes.
+		$args = Helpers::sanitize_args( $args );
 
 		$output = '';
 
@@ -638,6 +642,6 @@ class Display {
 	 */
 	public static function cache_get_key( $args ) {
 		// Versioned so lists cached before the access fixes are not served.
-		return 'wzpa_v2_' . md5( wp_json_encode( $args ) );
+		return 'wzpa_v3_' . md5( wp_json_encode( $args ) );
 	}
 }

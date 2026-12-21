@@ -2,7 +2,7 @@
 Tags: popular, popular authors, author, top authors, views, top 10
 Contributors: webberzone, Ajay
 Donate link: https://wzn.io/donate-wz
-Stable tag: 1.5.1
+Stable tag: 1.5.2
 Requires at least: 6.6
 Requires PHP: 7.4
 Tested up to: 7.2
@@ -98,6 +98,12 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 == Changelog ==
 
+= 1.5.2 =
+
+**Security**
+
+* Sanitized the list wrapper HTML (`before_list`, `after_list`, `before_list_item` and `after_list_item`) in shortcodes, blocks and widgets.
+
 = 1.5.1 =
 
 Release date: 3 November 2026
@@ -142,5 +148,5 @@ For previous changelog entries please visit [Github Releases page](https://githu
 
 == Upgrade Notice ==
 
-= 1.5.1 =
-Security release. Update recommended.
+= 1.5.2 =
+Security release. Sanitizes the list wrapper HTML accepted by shortcodes, blocks and widgets. Update recommended.
