@@ -5,7 +5,7 @@ Guidance for AI coding agents working in this repository.
 ## Response Rules
 
 - Return only the changed function or section, not the full file
-- No explanation unless asked; no suggestions outside scope
+- No suggestions outside scope
 - Skip preamble and trailing summaries
 
 > **DEPRECATED:** This plugin is no longer maintained. v1.5.0 was the final release — the feature is now built into Top 10 Pro. Treat any work here as maintenance-only unless the user says otherwise.
@@ -25,7 +25,7 @@ Guidance for AI coding agents working in this repository.
 
 ## Plugin Overview
 
-Popular Authors (v1.5.0) is a Top 10 addon that shows a ranked list of the site's most-popular authors, derived from Top 10's visit-count data. Requires Top 10 active (`Requires Plugins: top-10`). Namespace: `WebberZone\Popular_Authors`. Constants: `POP_AUTHOR_VERSION`, `POP_AUTHOR_PLUGIN_DIR`, `POP_AUTHOR_PLUGIN_URL`, `POP_AUTHOR_PLUGIN_FILE`. Settings live inside Top 10's own `tptn_settings` option (no separate option key). Requires WordPress 6.6+, PHP 7.4+. No Freemius. v1.5.0 is the final release; the feature is now built into Top 10 Pro.
+Popular Authors is a Top 10 addon that shows a ranked list of the site's most-popular authors, derived from Top 10's visit-count data. Requires Top 10 active (`Requires Plugins: top-10`). Namespace: `WebberZone\Popular_Authors`. Constants: `POP_AUTHOR_VERSION`, `POP_AUTHOR_PLUGIN_DIR`, `POP_AUTHOR_PLUGIN_URL`, `POP_AUTHOR_PLUGIN_FILE`. Settings live inside Top 10's own `tptn_settings` option (no separate option key). Requires WordPress 6.6+, PHP 7.4+. No Freemius. v1.5.0 is the final release; the feature is now built into Top 10 Pro.
 
 ## Commands
 
